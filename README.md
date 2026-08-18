@@ -1,3 +1,5 @@
+
+
 # Smart DNS
 
 A minimal implementation of a Shecan-like service. It combines a lightweight DNS server written in Python with an Nginx based transparent proxy. Whitelisted domains resolve to your public IP while all other lookups are resolved normally.
@@ -44,7 +46,7 @@ A minimal implementation of a Shecan-like service. It combines a lightweight DNS
 python3 dns.py --ip ENV --whitelist domains --port 53
 ```
 
-Use `--ip ENV` to read the IP from the `PUB_IP` environment variable, or supply the IP directly. Set `--whitelist ALL` (or `DNS_ALLOW_ALL=YES`) to allow every domain.
+Use `--ip ENV` to read the IP from the `PUB_IP` environment variable (set `PUB_IP` first), or supply the IP directly. Set `--whitelist ALL` (or `DNS_ALLOW_ALL=YES`) to allow every domain.
 
 ### Testing
 
